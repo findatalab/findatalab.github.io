@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лаборатория анализа данных | Финансовый Университет</title>
+    <style>
+        /* Сброс отступов и базовые стили */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8f9fa;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Шапка */
+        header {
+            background: linear-gradient(135deg, #0b2b4e, #1a4a7a);
+            color: white;
+            padding: 40px 0;
+            text-align: center;
+            border-bottom: 5px solid #f4b400;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        /* Основной контент */
+        main {
+            padding: 40px 0;
+        }
+
+        section {
+            margin-bottom: 50px;
+        }
+
+        h2 {
+            font-size: 2rem;
+            color: #0b2b4e;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #f4b400;
+            display: inline-block;
+        }
+
+        .description {
+            background-color: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            margin-bottom: 40px;
+            font-size: 1.1rem;
+        }
+
+        /* Сетка для проектов */
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .project-card {
+            background-color: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border-top: 4px solid #1a4a7a;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 20px rgba(0,0,0,0.12);
+        }
+
+        .project-card h3 {
+            font-size: 1.5rem;
+            color: #0b2b4e;
+            margin-bottom: 15px;
+        }
+
+        .project-card p {
+            color: #555;
+            margin-bottom: 0;
+        }
+
+        /* Подвал */
+        footer {
+            background-color: #0b2b4e;
+            color: white;
+            text-align: center;
+            padding: 25px 0;
+            margin-top: 40px;
+        }
+
+        footer p {
+            opacity: 0.9;
+            font-size: 1rem;
+        }
+
+        /* Адаптивность */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2rem;
+            }
+            h2 {
+                font-size: 1.7rem;
+            }
+            .projects-grid {
+                grid-template-columns: 1fr; /* Один блок в ряд на мобильных */
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Лаборатория анализа данных</h1>
+            <p>Учебно-научная лаборатория кафедры искусственного интеллекта</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- О лаборатории -->
+        <section>
+            <h2>О лаборатории</h2>
+            <div class="description">
+                <p>Учебно-научная лаборатория анализа данных кафедры искусственного интеллекта работает на стыке науки и образования. Основные усилия направлены на разработку и реализацию анализа данных и искусственного интеллекта. В лаборатории проходят практику студенты факультета ИТиАБД Финансового Университета. Силами практикантов реализуются следующие проекты:</p>
+            </div>
+        </section>
+
+        <!-- Проекты -->
+        <section>
+            <h2>Наши проекты</h2>
+            <div class="projects-grid">
+                
+                <!-- Проект FinGPT -->
+                <div class="project-card">
+                    <h3>Проект «FinGPT»</h3>
+                    <p>Проект «FinGPT» ставит перед собой задачу создать интеллектуальную вопросно-ответную систему для студентов, сотрудников и преподавателей Финансового университета. Эта система предоставляет пользователям доступ к знаниям и ресурсам, необходимым для решения различных учебных и исследовательских задач.</p>
+                </div>
+
+                <!-- Проект Город LLM -->
+                <div class="project-card">
+                    <h3>Проект «Город LLM»</h3>
+                    <p>Проект "Город LLM" нацелен на создание виртуальной модели города, в которой жители представлены с помощью больших языковых моделей (LLM). В рамках этого проекта проводится ряд экспериментов, направленных на изучение реакций разных групп LLM на актуальные новости и события. Цель заключается в том, чтобы проанализировать, насколько эти реакции совпадают с реакциями реальных людей.</p>
+                </div>
+
+                <!-- Проект Аудитор -->
+                <div class="project-card">
+                    <h3>Проект «Аудитор»</h3>
+                    <p>Система аудита учебных материалов с использованием современных методов и подходов — RAG, LLM.</p>
+                </div>
+
+                <!-- Проект Школьный базар -->
+                <div class="project-card">
+                    <h3>Проект «Школьный базар»</h3>
+                    <p>Рекомендательная система по выбору школьных товаров.</p>
+                </div>
+
+                <!-- Проект ML ASR -->
+                <div class="project-card">
+                    <h3>Проект «ML ASR»</h3>
+                    <p>Разработка моделей машинного обучения детекции и фильтрации аудиосигналов для улучшения качества распознавания речи.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>© 2024 Лаборатория анализа данных, кафедра искусственного интеллекта, Факультет ИТиАБД</p>
+            <p style="margin-top: 10px; font-size: 0.9rem;">Финансовый Университет при Правительстве РФ</p>
+        </div>
+    </footer>
+</body>
+</html>
